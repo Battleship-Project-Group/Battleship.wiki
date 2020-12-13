@@ -33,3 +33,4 @@ This page outlines the tasks that were undergone each week and by whom. A more i
 * Leader board functionality added (Jese Hernandez)
 * Displaying/Hiding game buttons depending on game state implemented (Michael Spohn)
 * Various bug fixes (Jese Hernandez & Michael Spohn)
+* Code cleanup (Jese Hernandez & Michael Spohn)
